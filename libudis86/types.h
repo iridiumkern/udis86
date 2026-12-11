@@ -26,6 +26,8 @@
 #ifndef UD_TYPES_H
 #define UD_TYPES_H
 
+#define __UD_STANDALONE__
+
 #ifdef __KERNEL__
   /* 
    * -D__KERNEL__ is automatically passed on the command line when
@@ -128,6 +130,9 @@ enum ud_type
   UD_OP_JIMM, UD_OP_CONST
 };
 
+#include <stdint.h>
+#include <stddef.h>
+#include <stdarg.h>
 #include "itab.h"
 
 union ud_lval {
